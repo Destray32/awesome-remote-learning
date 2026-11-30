@@ -87,6 +87,7 @@ Apps and tools that help educators and learners stay organized and productive in
 - [Asana](https://asana.com/) • Task management platform to track projects and workflows. **[FREE]**
 
 - [Novastart](https://novastart.com/) • Infinite-canvas workspace for apps, shared canvases, and AI agents. [Free plan; paid collaboration and AI]
+- [YayPomo](https://yaypomo.com/) • Free no-signup Pomodoro timer with ambient scenes and lo-fi or rain sound for study sessions. **[FREE]**
 
 ## Study Resources
 
