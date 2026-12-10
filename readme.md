@@ -94,6 +94,7 @@ Valuable resources to enhance studying, including open textbooks, e-books, and m
 
 - [OpenStax](https://openstax.org/) • Offers free, peer-reviewed, and openly licensed college textbooks. **[FREE]**
 - [Quizlet](https://quizlet.com/) • A popular study platform with flashcards, games, and quizzes on various subjects. **[Free plan available]**
+- [Library of Alexandria](https://libraryofalexandria.com/collections/free-books) • 200,000+ classic books to read and listen to, in 25 languages, with a free preview of every book and a free trial.
 
 ## Community and Forums
 
