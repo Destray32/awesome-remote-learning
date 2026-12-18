@@ -92,6 +92,7 @@ Apps and tools that help educators and learners stay organized and productive in
 
 Valuable resources to enhance studying, including open textbooks, e-books, and more.
 
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) • Free 15-language clinical & nutrition health reference with 5 AI agent skills, zero-auth Remote MCP, and 41 WHO Asia-Pacific & clinical calculators. **[FREE]**
 - [OpenStax](https://openstax.org/) • Offers free, peer-reviewed, and openly licensed college textbooks. **[FREE]**
 - [Quizlet](https://quizlet.com/) • A popular study platform with flashcards, games, and quizzes on various subjects. **[Free plan available]**
 
