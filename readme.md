@@ -94,6 +94,7 @@ Valuable resources to enhance studying, including open textbooks, e-books, and m
 
 - [OpenStax](https://openstax.org/) • Offers free, peer-reviewed, and openly licensed college textbooks. **[FREE]**
 - [Quizlet](https://quizlet.com/) • A popular study platform with flashcards, games, and quizzes on various subjects. **[Free plan available]**
+- [GetYouTubeTranscript](https://getyoutubetranscript.com/) • Turns a YouTube lecture or tutorial link into a readable transcript to search, quote or download for study notes. **[Free plan available]**
 
 ## Community and Forums
 
