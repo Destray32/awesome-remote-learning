@@ -76,6 +76,7 @@ Essential tools to create interactive and engaging virtual classrooms.
 - [Padlet](https://padlet.com/) • Virtual wall for sharing ideas, images, and videos.
 - [Seesaw](https://web.seesaw.me/) • Digital portfolio tool for student engagement and parent communication.
 - [Fair Spinner Wheel](https://fairspinnerwheel.com/student-picker/) • Free random name picker and spinner wheel for calling on students fairly and making random groups.
+- [Visual Timer for Google Slides](https://visualtimer.org/google-slides-timer/) • Free browser extension that embeds a live visual countdown timer directly inside Google Slides lessons for remote and hybrid classes.
 
 
 ## Productivity and Organization
