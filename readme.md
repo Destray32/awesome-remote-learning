@@ -76,6 +76,7 @@ Essential tools to create interactive and engaging virtual classrooms.
 - [Padlet](https://padlet.com/) • Virtual wall for sharing ideas, images, and videos.
 - [Seesaw](https://web.seesaw.me/) • Digital portfolio tool for student engagement and parent communication.
 - [Fair Spinner Wheel](https://fairspinnerwheel.com/student-picker/) • Free random name picker and spinner wheel for calling on students fairly and making random groups.
+- [DrawMini](https://drawmini.com/) • Free Paint 11 style drawing in the browser for Mac, Chromebook and Linux, no account needed. **[Free]**
 
 
 ## Productivity and Organization
