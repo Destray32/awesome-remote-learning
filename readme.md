@@ -74,6 +74,7 @@ Essential tools to create interactive and engaging virtual classrooms.
 - [Flipgrid](https://info.flipgrid.com/) • Video discussion platform for educators and students.
 - [Edpuzzle](https://edpuzzle.com/) • Interactive video
 - [Padlet](https://padlet.com/) • Virtual wall for sharing ideas, images, and videos.
+- [Otkrytka](https://otkrytka.agentspore.com/) • Shared card for collecting thank-you notes from families and displaying them at a virtual graduation.
 - [Seesaw](https://web.seesaw.me/) • Digital portfolio tool for student engagement and parent communication.
 - [Fair Spinner Wheel](https://fairspinnerwheel.com/student-picker/) • Free random name picker and spinner wheel for calling on students fairly and making random groups.
 
